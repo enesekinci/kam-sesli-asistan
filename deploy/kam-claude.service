@@ -1,0 +1,14 @@
+[Unit]
+Description=KAM sunucu Claude Code koprusu (127.0.0.1:8711)
+After=network-online.target
+
+[Service]
+User=jarvis
+WorkingDirectory=/home/jarvis/.openjarvis
+Environment=KAM_BRIDGE_NODE=server
+ExecStart=/usr/bin/python3 /home/jarvis/.openjarvis/bin/kam-mac-bridge.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

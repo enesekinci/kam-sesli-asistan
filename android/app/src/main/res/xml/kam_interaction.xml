@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- KAM varsayilan dijital asistan olarak secilebilsin. Kilit ekranindan acilmaz:
+     kilitliyken baskasi takvim/notlara erisemesin diye. -->
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="com.kam.asistan.KamSessionService"
+    android:recognitionService="com.kam.asistan.KamRecognitionService"
+    android:supportsAssist="true"
+    android:supportsLaunchVoiceAssistFromKeyguard="false"
+    android:supportsLocalInteraction="false" />

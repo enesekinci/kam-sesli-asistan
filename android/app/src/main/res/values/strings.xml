@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">KAM iki is icin kullanir: 1) Sesle onayladigin WhatsApp mesajinin gonder tusuna basar. 2) Sen sesle istediginde (ekranda ne var, su dugmeye bas, sunu yaz) o anki ekrani okur ve islem yapar. Ekran icerigi kaydedilmez; gonder, sil, ode gibi dugmeler icin her seferinde sesli onay ister.</string>
+</resources>

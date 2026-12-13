@@ -1,0 +1,21 @@
+[Unit]
+Description=KAM / Jarvis asistan sunucusu (Telegram + arac API)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=jarvis
+WorkingDirectory=/home/jarvis/.openjarvis
+EnvironmentFile=/home/jarvis/.openjarvis/secrets.env
+Environment=PATH=/home/jarvis/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/jarvis/.openjarvis/.venv/bin/python server/jarvis_server.py
+Restart=always
+RestartSec=5
+MemoryMax=1500M
+CPUQuota=150%
+NoNewPrivileges=yes
+StandardOutput=append:/home/jarvis/.openjarvis/logs/server.log
+StandardError=append:/home/jarvis/.openjarvis/logs/server.log
+
+[Install]
+WantedBy=multi-user.target
